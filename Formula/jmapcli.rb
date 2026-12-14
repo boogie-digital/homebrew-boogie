@@ -5,8 +5,8 @@
 class Jmapcli < Formula
   desc "JMAP email + calendar client for the command line (by Boogie)"
   homepage "https://boogie.digital/cli/"
-  url "https://boogie.digital/cli/jmapcli-1.10.0.tar.gz"
-  sha256 "1683f9542e761aec36c48dddb2dd18cb1cf95441702066d76805c0e200ee4c39"
+  url "https://boogie.digital/cli/jmapcli-1.10.1.tar.gz"
+  sha256 "1dc92c03b1a30de12b86ced2e3849afbcbf76ec12abeb9c7331ecfc0e58acaff"
   license :cannot_represent # proprietary, binary-only
 
   depends_on arch: :arm64
@@ -17,6 +17,6 @@ class Jmapcli < Formula
   end
 
   test do
-    assert_match "1.10.0", shell_output("#{bin}/jmapcli --version")
+    assert_match "1.10.1", shell_output("#{bin}/jmapcli --version")
   end
 end
